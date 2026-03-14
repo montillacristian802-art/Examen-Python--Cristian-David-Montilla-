@@ -1,0 +1,82 @@
+[
+    {
+        "Departamento": "Antioquia",
+        "Cantidad_Votantes_Hombres": 1200000,
+        "Cantidad_Votantes_Mujeres": 1300000,
+        "Total_Votantes": 2500000,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Cundinamarca",
+        "Cantidad_Votantes_Hombres": 800000,
+        "Cantidad_Votantes_Mujeres": 850000,
+        "Total_Votantes": 1650000,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Valle del Cauca",
+        "Cantidad_Votantes_Hombres": 900000,
+        "Cantidad_Votantes_Mujeres": 950000,
+        "Total_Votantes": 1850000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Atlantico",
+        "Cantidad_Votantes_Hombres": 600000,
+        "Cantidad_Votantes_Mujeres": 650000,
+        "Total_Votantes": 1250000,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Santander",
+        "Cantidad_Votantes_Hombres": 500000,
+        "Cantidad_Votantes_Mujeres": 520000,
+        "Total_Votantes": 1020000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Bolivar",
+        "Cantidad_Votantes_Hombres": 450000,
+        "Cantidad_Votantes_Mujeres": 470000,
+        "Total_Votantes": 920000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Narino",
+        "Cantidad_Votantes_Hombres": 400000,
+        "Cantidad_Votantes_Mujeres": 420000,
+        "Total_Votantes": 820000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Cordoba",
+        "Cantidad_Votantes_Hombres": 350000,
+        "Cantidad_Votantes_Mujeres": 360000,
+        "Total_Votantes": 710000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Tolima",
+        "Cantidad_Votantes_Hombres": 300000,
+        "Cantidad_Votantes_Mujeres": 320000,
+        "Total_Votantes": 620000,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Magdalena",
+        "Cantidad_Votantes_Hombres": 280000,
+        "Cantidad_Votantes_Mujeres": 290000,
+        "Total_Votantes": 570000,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    }
+]
